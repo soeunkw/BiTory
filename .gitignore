@@ -1,0 +1,7 @@
+.env
+BiTory/.streamlit/secrets.toml
+.venv/
+__pycache__/
+xtts/
+BiTory/candidates/*
+!BiTory/candidates/coqui_xtts_sample_reference_voices/
